@@ -1,0 +1,1 @@
+const DEFAULT_COUNTRY_CODE = '+968';
